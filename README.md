@@ -1,0 +1,15 @@
+### Problem Name: [Insert Name]
+- **Source & Rating:** [e.g., Codeforces 1600]
+- **Primary Topic:** [e.g., Tree DP]
+- **Failure Category:** 
+  - [ ] Didn't know technique
+  - [x] Couldn't find key observation
+  - [x] Had idea but couldn't implement
+  - [ ] Implementation bug / Corner cases
+  - [ ] Time limit exceeded / Wrong complexity
+- **What hint opened the problem?**
+  - "I needed to notice that the operation order doesn't change the parity of the sum."
+- **Key Insight / Clue I missed:**
+  - "When given $A_i \le 10^9$ with binary operations, look at bits independently instead of array elements as a whole."
+- **Action Item for Next Time:**
+  - "Check bit-wise independence first on XOR/OR array problems."
