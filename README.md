@@ -13,3 +13,19 @@
   - "When given $A_i \le 10^9$ with binary operations, look at bits independently instead of array elements as a whole."
 - **Action Item for Next Time:**
   - "Check bit-wise independence first on XOR/OR array problems."
+
+### Problem Name: [ARRAY ELIMINATION]
+- **Source & Rating:** CODEFORCE - 1300
+- **Primary Topic:** [BITS. BITMASK AND GCD]
+- **Failure Category:** 
+  - [x] Didn't know technique
+  - [x] Couldn't find key observation
+  - [ ] Had idea but couldn't implement
+  - [ ] Implementation bug / Corner cases
+  - [ ] Time limit exceeded / Wrong complexity
+- **What hint opened the problem?**
+  - "I needed to notice that the operation order doesn't change the parity of the sum."
+- **Key Insight / Clue I missed:**
+  - "Whole new type of problem"
+- **Action Item for Next Time:**
+  - "Count the bit first"
