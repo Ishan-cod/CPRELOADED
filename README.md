@@ -29,3 +29,19 @@
   - "Whole new type of problem"
 - **Action Item for Next Time:**
   - "Count the bit first"
+ 
+  - ### Problem Name: [K-Complete wordddd]
+- **Source & Rating:** CODEFORCE - 1500
+- **Primary Topic:** [Observation, Palindrome related]
+- **Failure Category:** 
+  - [ ] Didn't know technique
+  - [x] Couldn't find key observation
+  - [ ] Had idea but couldn't implement
+  - [ ] Implementation bug / Corner cases
+  - [ ] Time limit exceeded / Wrong complexity
+- **What hint opened the problem?**
+  - "Need to divide the string into size of k, and observe each"
+- **Key Insight / Clue I missed:**
+  - "Whole new type of problem, 1st time this type."
+- **Action Item for Next Time:**
+  - "Divide the string into parts of K size."
